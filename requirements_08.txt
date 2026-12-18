@@ -1,5 +1,5 @@
 transformers==4.51.1
-datasets==3.2.0
+datasets==5.0.1
 accelerate==1.4.0
 bitsandbytes==0.45.5
 peft==0.14.0
